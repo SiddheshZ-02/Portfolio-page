@@ -205,14 +205,14 @@ const Skills = () => {
       >
         <header>
           <h1 className="text-3xl sm:text-4xl font-bold">
-            My <span className="text-green-500">Skills</span>
+            My <span className="text-green-500">Tech</span>
           </h1>
-          <p className="text-gray-400 mt-2 sm:mt-4 text-sm sm:text-base">
+          {/* <p className="text-gray-400 mt-2 sm:mt-4 text-sm sm:text-base">
             I have a strong foundation in front-end development with a passion
             for creating clean, responsive, and user-focused web interfaces
             using modern web technologies. <br />
             My current skills set includes:
-          </p>
+          </p> */}
         </header>
 
         {/* Horizontal Infinite Scroll - Forward Direction */}

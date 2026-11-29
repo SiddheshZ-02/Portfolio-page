@@ -1,8 +1,8 @@
 import React from "react";
 import Navbar from "./Navbar";
-const prof2 = import.meta.env.BASE_URL + 'prof2.png';
-const github = import.meta.env.BASE_URL + 'github.png';
-const linkedin = import.meta.env.BASE_URL + 'linkedin.png';
+const prof2 = import.meta.env.BASE_URL + "prof2.png";
+const github = import.meta.env.BASE_URL + "github.png";
+const linkedin = import.meta.env.BASE_URL + "linkedin.png";
 import TextType from "./TextType";
 
 const Hero = () => {
@@ -52,7 +52,7 @@ const Hero = () => {
               text-[#3e0f4a] md:text-[#c744ec]"
             >
               <TextType
-                text={["Front-End Developer", "App Developer"]}
+                text={["React Native Developer", "App Developer"]}
                 typingSpeed={60}
                 pauseDuration={2000}
                 showCursor={true}
@@ -63,8 +63,8 @@ const Hero = () => {
             </h2>
           </header>
           <p className="text-base sm:text-lg md:text-lg lg:text-xl text-gray-200 mb-4 sm:mb-6">
-            I’m a dedicated Front-End Developer passionate about building clean,
-            responsive interfaces and high-quality apps for web and mobile.
+            I'm a React Native Developer passionate about building high-quality,
+            scalable, and user-friendly mobile applications for Android and iOS.
           </p>
 
           <div className="flex justify-center md:justify-start items-center space-x-6 mb-8 relative z-10">
@@ -99,7 +99,10 @@ const Hero = () => {
           </div>
 
           <div className="relative z-10">
-            <a href="_Siddhesh_FrontEnd-Developer.pdf.pdf" download="_Siddhesh_FrontEnd-Developer.pdf.pdf">
+            <a
+              href="Siddhesh_Zujam_React_Native_Developer.pdf"
+              download="Siddhesh_Zujam_React_Native_Developer.pdf"
+            >
               <button
                 className="group relative inline-flex items-center px-8 py-4 text-sm font-semibold
                   bg-gradient-to-r from-purple-600 to-cyan-500 rounded-full text-white
